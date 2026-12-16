@@ -1,0 +1,16 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Splunk local bundles or large exports (keep sample CSVs/logs tracked)
+*.tar.gz
+*.tgz
+*.splunk
