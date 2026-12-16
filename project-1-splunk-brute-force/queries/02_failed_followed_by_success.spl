@@ -1,0 +1,8 @@
+# Query 2: Detect Brute-Force Followed by Successful Login (4625 -> 4624)
+# Purpose: High-priority triage query to identify accounts that experienced > 5 failed logins
+#          followed by at least 1 successful login from the same Source IP.
+
+index=* (EventCode=4625 OR EventCode=4624)
+| stats count(eval(EventCode=4625)) as Failed, count(eval(EventCode=4624)) as Success by Account_Name, Source_Network_Address
+| where Failed > 5 AND Success >= 1
+| sort - Failed
