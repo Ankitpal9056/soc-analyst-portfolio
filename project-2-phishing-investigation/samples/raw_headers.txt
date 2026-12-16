@@ -1,0 +1,16 @@
+Return-Path: <bounce-8841@mailer.phish-infra.example>
+Delivered-To: ankit.verma@corp-target.example
+Received: from mail-relay.phish-infra.example (mail-relay.phish-infra.example [198.51.100.24])
+        by mx.corp-target.example with ESMTP id x91kLm002841
+        for <ankit.verma@corp-target.example>; Mon, 15 Dec 2026 11:04:18 +0530 (IST)
+Authentication-Results: mx.corp-target.example;
+        spf=fail (mx.corp-target.example: domain of corp-target.example does not designate 198.51.100.24 as permitted sender) smtp.mailfrom=bounce-8841@mailer.phish-infra.example;
+        dkim=fail (no DKIM signature present);
+        dmarc=fail (p=REJECT sp=REJECT dis=QUARANTINE) header.from=corp-target.example
+Date: Mon, 15 Dec 2026 11:04:12 +0530
+From: "IT Helpdesk" <security-alert@corp-target.example>
+Reply-To: <verify-account@micros0ft-verify.example>
+To: <ankit.verma@corp-target.example>
+Subject: [URGENT] Mandatory Password Expiration & Payroll Verification
+Message-ID: <20261215110412.8841@mailer.phish-infra.example>
+MIME-Version: 1.0

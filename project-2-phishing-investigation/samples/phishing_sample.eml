@@ -1,0 +1,41 @@
+Return-Path: <bounce-8841@mailer.phish-infra.example>
+Delivered-To: ankit.verma@corp-target.example
+Received: from mail-relay.phish-infra.example (mail-relay.phish-infra.example [198.51.100.24])
+        by mx.corp-target.example with ESMTP id x91kLm002841
+        for <ankit.verma@corp-target.example>; Mon, 15 Dec 2026 11:04:18 +0530 (IST)
+Authentication-Results: mx.corp-target.example;
+        spf=fail (mx.corp-target.example: domain of corp-target.example does not designate 198.51.100.24 as permitted sender) smtp.mailfrom=bounce-8841@mailer.phish-infra.example;
+        dkim=fail (no DKIM signature present);
+        dmarc=fail (p=REJECT sp=REJECT dis=QUARANTINE) header.from=corp-target.example
+Date: Mon, 15 Dec 2026 11:04:12 +0530
+From: "IT Helpdesk" <security-alert@corp-target.example>
+Reply-To: <verify-account@micros0ft-verify.example>
+To: <ankit.verma@corp-target.example>
+Subject: [URGENT] Mandatory Password Expiration & Payroll Verification
+Message-ID: <20261215110412.8841@mailer.phish-infra.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY_PHISH_LAB_2026"
+
+--BOUNDARY_PHISH_LAB_2026
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Employee,
+
+Your corporate SSO password will expire in 2 hours. To avoid account suspension and payroll hold, verify your credentials immediately using the secure portal below:
+
+https://login-portal.micros0ft-verify.example/auth/reset?id=94821
+
+Alternatively, open the attached verification notice (Account_Verification_Notice.html).
+
+Regards,
+IT Security Team
+--BOUNDARY_PHISH_LAB_2026
+Content-Type: text/html; name="Account_Verification_Notice.html"
+Content-Disposition: attachment; filename="Account_Verification_Notice.html"
+Content-Transfer-Encoding: base64
+
+PCFkb2N0eXBlIGh0bWw+CjxodG1sPgo8aGVhZD48dGl0bGU+U2ltdWxhdGVkIFBoaXNoaW5nIERl
+Y295PC90aXRsZT4KPC9oZWFkPgo8Ym9keT4KPHA+U0FGTSBMQUIgREVDT1kgQVRUQUNITU0OVCAt
+IE5PIEVYRUNVVEFCTEUgQ09ERS48L3A+CjwvYm9keT4KPC9odG1sPgo=
+--BOUNDARY_PHISH_LAB_2026--
