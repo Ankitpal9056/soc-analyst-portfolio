@@ -1,0 +1,39 @@
+_time,EventCode,LogName,Account_Name,Source_Network_Address,Workstation_Name,Logon_Type,Status,Sub_Status,Failure_Reason
+2026-12-15T08:12:05+05:30,4624,Security,neha.kapoor,10.0.14.9,WS-HR-02,2,0x0,0x0,Successful Logon
+2026-12-15T08:30:11+05:30,4625,Security,ankit.verma,10.0.12.18,WS-DEV-07,2,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T08:30:44+05:30,4625,Security,ankit.verma,10.0.12.18,WS-DEV-07,2,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T08:31:10+05:30,4624,Security,ankit.verma,10.0.12.18,WS-DEV-07,2,0x0,0x0,Successful Logon
+2026-12-15T09:05:00+05:30,4624,Security,neha.kapoor,10.0.14.9,WS-HR-02,2,0x0,0x0,Successful Logon
+2026-12-15T09:14:01+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:14:15+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:14:32+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:15:02+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:15:28+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:16:04+05:30,4625,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,3,0xC000006D,0xC0000071,Account password expired
+2026-12-15T09:22:40+05:30,4624,Security,priya.sharma,10.0.15.23,WS-FINANCE-04,2,0x0,0x0,Successful Logon after password reset
+2026-12-15T10:01:02+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:05+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:08+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:11+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:14+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:17+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:20+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:23+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T10:01:26+05:30,4625,Security,svc_backup,198.51.100.77,SRV-FILE-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T11:40:10+05:30,4624,Security,ankit.verma,10.0.12.18,WS-DEV-07,2,0x0,0x0,Successful Logon
+2026-12-15T14:22:01+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:03+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:05+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:07+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:09+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:11+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:13+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:15+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:17+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:19+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:21+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:23+05:30,4625,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0xC000006D,0xC000006A,Unknown user name or bad password
+2026-12-15T14:22:29+05:30,4624,Security,admin_raj,203.0.113.45,DC-PROD-01,10,0x0,0x0,Successful Logon
+2026-12-15T15:05:12+05:30,4624,Security,neha.kapoor,10.0.14.9,WS-HR-02,2,0x0,0x0,Successful Logon
+2026-12-15T15:40:18+05:30,4624,Security,ankit.verma,10.0.12.18,WS-DEV-07,2,0x0,0x0,Successful Logon
+2026-12-15T16:10:05+05:30,4624,Security,neha.kapoor,10.0.14.9,WS-HR-02,2,0x0,0x0,Successful Logon
